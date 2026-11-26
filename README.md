@@ -2,11 +2,11 @@
 
 Botadex is an Android gardening companion for exploring crop information and keeping track of plants you grow. It includes an on-device TensorFlow Lite image classifier, an offline crop library, a planting journal, and scheduled reminders.
 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/58dbcfa6-4bdd-48ff-89b5-825cd10add02" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/58dbcfa6-4bdd-48ff-89b5-825cd10add02" />
 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/3d9053f9-4174-4a8a-8b99-ac1e021bafdc" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/3d9053f9-4174-4a8a-8b99-ac1e021bafdc" />
 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/3f6c7915-3a94-467a-bd78-217a8b27ec10" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/3f6c7915-3a94-467a-bd78-217a8b27ec10" />
 
 
 ## Features
