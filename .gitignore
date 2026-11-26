@@ -1,15 +1,39 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Gradle and build outputs
+.gradle/
+**/build/
+captures/
+*.apk
+*.aab
+*.ap_
+
+# Local Android SDK configuration
 local.properties
+
+# Android Studio / IntelliJ machine-specific files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/appInsightsSettings.xml
+
+# Signing credentials and local secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+secrets.properties
+.env
+.env.*
+
+# Logs and local data
+*.log
+*.hprof
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
